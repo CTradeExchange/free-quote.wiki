@@ -48,12 +48,8 @@ Welcome to the free-quote wiki!
 - [取消报价订阅](./websocket接口-取消报价订阅)
 
 ## Python使用示例,超简单上手
-
-- [http请求示例](./example/http_request.py)
-- [websocket请求示例](./example/websocket_request.py)
-
-
-
+- [http请求示例](https://github.com/CTradeExchange/free-quote/blob/5d9c0604e3c16439879314910bf2d4ecf9620f33/example/http_request.py)
+- [websocket请求示例](https://github.com/CTradeExchange/free-quote/blob/5d9c0604e3c16439879314910bf2d4ecf9620f33/example/websocket_request.py)
 
 ## 联系我们
 
