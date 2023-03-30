@@ -39,13 +39,13 @@ Welcome to the free-quote wiki!
 - [K线查询](./http接口-K线查询)
 
 ### websocket接口
-- [行情地址说明](./websocket接口/行情地址说明)
-- [接口限制](./websocket接口/接口限制)
-- [通用标准头](./websocket接口/通用标准头)
-- [心跳](./websocket接口/心跳)
-- [成交报价订阅](./websocket接口/成交报价订阅)
-- [盘口报价订阅](./websocket接口/盘口报价订阅)
-- [取消报价订阅](./websocket接口/取消报价订阅)
+- [行情地址说明](./websocket接口-行情地址说明)
+- [接口限制](./websocket接口-接口限制)
+- [通用标准头](./websocket接口-通用标准头)
+- [心跳](./websocket接口-心跳)
+- [成交报价订阅](./websocket接口-成交报价订阅)
+- [盘口报价订阅](./websocket接口-盘口报价订阅)
+- [取消报价订阅](./websocket接口-取消报价订阅)
 
 ## Python使用示例,超简单上手
 
