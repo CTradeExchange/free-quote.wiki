@@ -1,13 +1,13 @@
 # 行情地址说明
 /quote-stock-api    股票查询API
 
-查询API为http协议，url为https://quote.tradeswitcher.com/quote-stock-api
+查询API为http协议，url为https://quote.tradeswitcher.com/quote-stock-api<br/>
 
-每发送一次查询请求或者订阅请求时，需要带上token信息，当前支持的token如下：
+每发送一次查询请求或者订阅请求时，需要带上token信息，当前支持的token如下：<br/>
 65b31e26-312c-4e71-89ae-f5e33073d1c8-1676446387481<br/>
 
-要调用查询API，比如查询K线，最后发送的url为
-https://quote.tradeswitcher.com/quote-stock-api/kline?token=65b31e26-312c-4e71-89ae-f5e33073d1c8-1676446387481
-请求方式：GET
+要调用查询API，比如查询K线，最后发送的url为<br/>
+https://quote.tradeswitcher.com/quote-stock-api/kline?token=65b31e26-312c-4e71-89ae-f5e33073d1c8-1676446387481<br/>
+请求方式：GET<br/>
 
-具体调用API下的那个接口，请查看http接口列表，以JSON为载体放到请求的body里
+具体调用API下的那个接口，请查看http接口列表，以JSON为载体放到请求的body里<br/>
